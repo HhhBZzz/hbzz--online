@@ -2584,3 +2584,80 @@ h2 {
     transform: none !important;
   }
 }
+
+@media (max-width: 768px) {
+  .hero-type-kicker {
+    top: 10% !important;
+    left: 5% !important;
+    padding: 2vw 4vw !important;
+    color: #E5B235 !important;
+    background-color: #111 !important;
+    font-size: 6vw !important;
+    transform: skewX(-12deg) rotate(-8deg) !important;
+  }
+
+  .title-better,
+  .title-call,
+  .title-han {
+    text-shadow: 1vw 1vw 0 #8B0000 !important;
+  }
+
+  .title-better {
+    top: 18% !important;
+    left: 5% !important;
+    font-size: 26vw !important;
+  }
+
+  .title-call {
+    top: 26% !important;
+    left: 45% !important;
+    margin-top: -2vw !important;
+    font-size: 14vw !important;
+  }
+
+  .title-han {
+    top: 32% !important;
+    left: 8% !important;
+    font-size: 28vw !important;
+  }
+
+  .hero-ink-cta {
+    top: 48% !important;
+    left: 15% !important;
+    width: 22vw !important;
+    height: 22vw !important;
+    display: flex !important;
+    color: #E5B235 !important;
+    background: #111 !important;
+    font-size: 3.5vw !important;
+    z-index: 14 !important;
+  }
+
+  .badge-case {
+    top: 60% !important;
+    bottom: auto !important;
+    left: 5% !important;
+    display: grid !important;
+    font-size: 3.5vw !important;
+    z-index: 13 !important;
+  }
+
+  .badge-portfolio,
+  .badge-projects {
+    display: inline-grid !important;
+    font-size: 3.5vw !important;
+    z-index: 13 !important;
+  }
+
+  .badge-portfolio {
+    top: 45% !important;
+    right: 10% !important;
+    left: auto !important;
+  }
+
+  .badge-projects {
+    top: 65% !important;
+    right: 45% !important;
+    left: auto !important;
+  }
+}
