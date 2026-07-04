@@ -2604,7 +2604,7 @@ h2 {
 
   .title-better {
     top: 18% !important;
-    left: 5% !important;
+    left: 8% !important;
     font-size: 26vw !important;
   }
 
@@ -2617,29 +2617,67 @@ h2 {
 
   .title-han {
     top: 32% !important;
-    left: 8% !important;
+    left: 10% !important;
     font-size: 28vw !important;
   }
 
   .hero-ink-cta {
-    top: 48% !important;
-    left: 15% !important;
-    width: 22vw !important;
-    height: 22vw !important;
+    top: 46% !important;
+    left: 35% !important;
+    width: 18vw !important;
+    height: 18vw !important;
     display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     color: #E5B235 !important;
     background: #111 !important;
-    font-size: 3.5vw !important;
-    z-index: 14 !important;
+    font-size: 3vw !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    z-index: 20 !important;
   }
 
   .badge-case {
-    top: 60% !important;
+    top: 56% !important;
     bottom: auto !important;
-    left: 5% !important;
-    display: grid !important;
-    font-size: 3.5vw !important;
+    left: 8% !important;
+    width: 22vw !important;
+    height: 22vw !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 2px solid #111 !important;
+    border-radius: 50% !important;
+    padding: 1vw !important;
+    background: transparent !important;
+    font-size: 3vw !important;
+    line-height: 0.86 !important;
     z-index: 13 !important;
+  }
+
+  .badge-case::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 3px !important;
+    right: 3px !important;
+    bottom: 3px !important;
+    left: 3px !important;
+    border: 1.5px dashed #111 !important;
+    border-radius: 50% !important;
+    background: none !important;
+    -webkit-mask: none !important;
+    mask: none !important;
+    pointer-events: none !important;
+  }
+
+  .badge-case::after {
+    content: none !important;
+  }
+
+  .badge-case span {
+    max-width: 70% !important;
+    transform: rotate(-5deg) !important;
   }
 
   .badge-portfolio,
@@ -2650,14 +2688,24 @@ h2 {
   }
 
   .badge-portfolio {
-    top: 45% !important;
-    right: 10% !important;
+    top: 38% !important;
+    right: 5% !important;
     left: auto !important;
+    transform: rotate(10deg) !important;
   }
 
   .badge-projects {
     top: 65% !important;
-    right: 45% !important;
-    left: auto !important;
+    left: 25% !important;
+    right: auto !important;
+    transform: rotate(-15deg) !important;
+  }
+
+  .hero-marquee,
+  .footer-marquee {
+    display: flex !important;
+    align-items: center !important;
+    padding: 2vw 0 !important;
+    line-height: 1 !important;
   }
 }
