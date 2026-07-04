@@ -1,0 +1,52 @@
+Han Bingzheng
+Java Agent Developer / Fresh Graduate
+Domain: https://hbzz.online
+Email: hbzz777@163.com
+Phone: +(86) 15124562286
+GitHub: https://github.com/areyoudeadlyet
+
+Profile
+Fresh graduate focused on Java Agent engineering. I build Spring AI based Agent Runtime, RAG memory, tool calling governance, trace evaluation, and Java backend services.
+
+Education
+Bachelor's degree, Data Science and Big Data Technology.
+
+Target Role
+Agent Development Engineer. Preferred locations: Beijing / Shenzhen.
+
+Core Skills
+Java, Spring Boot, Spring AI, LangChain4j, MyBatis-Plus, MySQL, Redis/Redisson, Redis Vector Store, RabbitMQ, SSE, WebSocket, CompletableFuture, Feishu API, Vue 3, Python/FastAPI.
+
+Agent Engineering
+- Multi-model access with Claude, DeepSeek, Qwen style providers.
+- Agent Runtime / Harness design: planning, reasoning, memory, tool calling, lifecycle, sandbox boundary, scheduling, and observability.
+- RAG and memory systems: Query Rewrite, Embedding retrieval, short-term conversation memory, long-term semantic memory, context budget, and memory isolation.
+- Tool governance: Spring AI @Tool, AOP, permission strategy, risk level, approval proposal, audit trace, and ToolExecutionContext.
+- Runtime evaluation: route quality, tool use, evidence quality, reflection, answer quality, cost, and risk scoring.
+
+Work Experience
+Beijing RenSheng Intelligence Technology, Agent Development Intern, 2026.03-2026.06
+- Joined the RenKang store intelligence project and communicated with store staff and owners to clarify customer consultation, service, employee Q&A, and document lookup scenarios.
+- Helped turn rough business requirements into assistant flows, prompt logic, context assembly, session isolation, fallback handling, API contracts, and test cases.
+- Completed backend feature work, interface integration, troubleshooting, interface documentation, and feedback records.
+
+Hangzhou Xubei Technology, Java Development Intern, 2025.08-2026.02
+- Worked on virtual goods trading platform modules including product details, shopping cart, and product status synchronization.
+- Used Redis Hash/Bitmap, distributed locks, empty-object cache, and expiration strategy to reduce pressure on hot product queries.
+- Used CompletableFuture plus a custom thread pool to parallelize remote calls for product, price, stock, and details, reducing core product-detail RT from about 450ms to 85ms.
+
+Selected Projects
+1. SpringClaw Enterprise Agent Runtime / Harness
+   Java 17, Spring Boot 3.5, Spring AI 1.1, MyBatis-Plus, MySQL, Redis/Redisson, Redis Vector Store, RabbitMQ, SSE, WebSocket, Feishu SDK, Vue 3, Python Skill.
+   Built provider/model/runtime configuration, Agent execution state machine, memory/context system, tool calling governance, skill workflow extension, workspace guardrails, trace, and quality evaluation.
+
+2. Enterprise Training Assistant
+   Python, FastAPI, LangChain, RAGFlow, MongoDB, SSE, DashScope/Qwen API, Feishu message entry.
+   Built intent routing, Query Rewrite, knowledge retrieval, answer generation, session persistence, assistant selection via Function Calling, and multi-channel session mapping. Improved complex consultation intent accuracy from 75% to 94%.
+
+3. Xubei Virtual Goods Trading Platform
+   Spring Boot, Spring Cloud Alibaba, Nacos, Gateway, OpenFeign, MyBatis-Plus, MySQL, Redis/Redisson, RabbitMQ, Vue 3.
+   Implemented product-detail aggregation, shopping cart operations, product availability pre-filtering, cache protection, and parallel remote-call orchestration.
+
+Positioning
+Java backend foundation plus deep Agent engineering practice. I care about problem decomposition, code quality, test verification, and turning real business scenarios into shippable systems.
